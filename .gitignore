@@ -1,0 +1,22 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Streamlit
+.streamlit/secrets.toml
+
+# アプリ固有
+cache/
+launchd.log
+launchd.err.log
+*.command
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/

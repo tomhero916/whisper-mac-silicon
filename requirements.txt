@@ -1,0 +1,8 @@
+streamlit>=1.31.0
+mlx-whisper>=0.3.0
+ffmpeg-python>=0.2.0
+silero-vad>=5.0
+torch>=2.0.0
+torchaudio>=2.0.0
+numpy>=1.24.0
+soundfile>=0.12.0
